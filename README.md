@@ -1,1 +1,1 @@
-# NJCU-new
+# njcinematic
